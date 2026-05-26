@@ -28,7 +28,7 @@ Outside the classroom, I focus on building portfolio projects that mirror real p
 `AWS` (Kinesis, S3, ECS Fargate, Aurora, DynamoDB, Athena, QuickSight) · `Event-Driven Systems` · `System Design`
 
 **Data Science & ML**
-`Pandas` · `NumPy` · `scikit-learn` · `TensorFlow` · `PyTorch` · `Jupyter` · `CNN / Computer Vision`
+`Pandas` · `NumPy` · `scikit-learn` · `TensorFlow` · `PyTorch` · `Jupyter` · `CNN / Computer Vision` · 'OpenCV' · 'Face Recognition'
 
 **Web & Tools**
 `Flask` · `Docker` · `Git` · `Linux` · `Data Visualization`
@@ -43,6 +43,10 @@ Normalized university records system in MySQL. Six 3NF tables, four analytical v
 
 📊 **[Social Media Analysis Database](https://github.com/ramswargam1234/social-media-analysis-db)**
 Flask + MySQL web application for managing and analyzing social media post data. End-to-end project covering schema design, backend logic, and query interface. *(CS 5330/7330 — Database Concepts)*
+
+🚗 [**HopIn — MERN Carpooling Platform**](https://github.com/ramswargam1234/HopIn-carpooling-app) Full-stack ride-sharing web app connecting urban commuters along shared routes. Features polyline-based ride matching using Google Maps Directions API, JWT authentication, real-time chat via Socket.IO, and atomic seat booking with MongoDB. *(UCEOU — Major Project)*
+
+🎓 [Automatic Attendance System](https://github.com/ramswargam1234/automatic-attendance-system) — Real-time facial recognition attendance system built with Python, OpenCV, and dlib's ResNet face encoder. Captures webcam video, identifies known faces, and logs attendance to local CSV with configurable duplicate-prevention threshold. *(Mini Project — Machine Learning)*
 
 ## Currently Learning
 
