@@ -53,7 +53,7 @@ Sharpening my skills in **data engineering fundamentals** — ETL pipeline desig
 
 ## Let's Connect
 
-📫 **Email:** [rswargam@smu.edu](mailto:rswargam@smu.edu)
+📫 **Email:** [ramswargam1234@gmail.com](mailto:ramswargam1234@gmail.com)
 💼 **LinkedIn:** [linkedin.com/in/ram-swargam-96824726a](https://linkedin.com/in/ram-swargam-96824726a)
 💻 **GitHub:** You're already here!
 
