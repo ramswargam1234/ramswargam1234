@@ -27,8 +27,7 @@ Outside the classroom, I focus on building portfolio projects that mirror real p
 **Cloud & Architecture**
 `AWS` (Kinesis, S3, ECS Fargate, Aurora, DynamoDB, Athena, QuickSight) · `Event-Driven Systems` · `System Design`
 
-**Data Science & ML**
-`Pandas` · `NumPy` · `scikit-learn` · `TensorFlow` · `PyTorch` · `Jupyter` · `CNN / Computer Vision` · 'OpenCV' · 'Face Recognition'
+**Data Science & ML** `Pandas` · `NumPy` · `scikit-learn` · `TensorFlow` · `PyTorch` · `Jupyter` · `CNN / Computer Vision` · `OpenCV` · `Face Recognition`
 
 **Web & Tools**
 `Flask` · `Docker` · `Git` · `Linux` · `Data Visualization`
